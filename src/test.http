@@ -1,0 +1,53 @@
+### GET ALL STUDENTS
+GET http://localhost:8080/api/students
+
+###
+
+### POST NEW STUDENT 1
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name": "Deekshitha",
+  "email": "deekshitha@gmail.com",
+  "marks": 95
+}
+
+###
+
+### POST NEW STUDENT 2
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name": "Priya",
+  "email": "priya@gmail.com",
+  "marks": 92
+}
+
+###
+
+### GET STUDENT BY ID
+GET http://localhost:8080/api/students/1
+
+###
+
+### PUT UPDATE STUDENT (Change marks to 98)
+PUT http://localhost:8080/api/students/1
+Content-Type: application/json
+
+{
+  "name": "Deekshitha",
+  "email": "deekshitha@gmail.com",
+  "marks": 98
+}
+
+###
+
+### DELETE STUDENT
+DELETE http://localhost:8080/api/students/2
+
+###
+
+### GET ALL STUDENTS AFTER DELETE
+GET http://localhost:8080/api/students
