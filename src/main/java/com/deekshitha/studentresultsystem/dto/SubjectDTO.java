@@ -1,0 +1,5 @@
+package com.deekshitha.studentresultsystem.dto;
+
+public class SubjectDTO {
+    
+}
