@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8081/api";
+const BASE_URL = "http://localhost:8080/api";
 
 const api = axios.create({
   baseURL: BASE_URL,
@@ -16,7 +16,6 @@ export const deleteStudent = (id) => api.delete(`/students/${id}`);
 export const registerUser = (credentials) => api.post("/auth/register", credentials);
 export const loginUser = (credentials) => api.post("/auth/login", credentials);
 
-// Subjects
 export const getAllSubjects = () => api.get("/subjects");
 export const getSubjectById = (id) => api.get(`/subjects/${id}`);
 export const createSubject = (subject) => api.post("/subjects", subject);
